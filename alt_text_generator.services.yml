@@ -1,0 +1,8 @@
+services:
+  alt_text_generator.alt_text_service:
+    class: Drupal\alt_text_generator\Service\AltTextService
+    arguments:
+      - '@entity_type.manager'
+      - '@queue'
+      - '@logger.factory'
+      - '@config.factory'

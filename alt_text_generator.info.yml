@@ -1,0 +1,7 @@
+name: 'Media Alt Text Generator'
+type: module
+description: 'Automatically generates alt text for images using Google Cloud Vision API'
+core_version_requirement: ^11
+package: Custom
+dependencies:
+  - drupal:media
